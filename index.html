@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dilshodbek — Portfolio</title>
+  <link rel="stylesheet" href="./style.css"/>
+  <script src="https://kit.fontawesome.com/4e3a42e8cc.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="menu">
+      <div class="logo">Dilshodbek</div>
+      <ul class="menu-list">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <!-- DARK MODE SWITCH -->
+    <button id="theme-toggle" class="theme-btn">
+      <i class="fa-solid fa-moon"></i>
+    </button>
+  </header>
+
+  <!-- HERO / BANNER -->
+  <section id="home" class="banner">
+    <div class="intro">
+      <h1>Abduqodirov Dilshodbek</h1>
+      <h3><span class="typing"></span></h3>
+      <p>I build modern, responsive and scalable web applications.</p>
+      <a href="#projects" class="btn">View Projects</a>
+    </div>
+    <div class="profile-photo">
+      <img src="./photo_3_2025-06-01_11-38-05.jpg" alt="Dilshodbek photo"/>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a passionate Full Stack Developer who loves crafting clean code and beautiful interfaces.
+      I focus on performance, accessibility, and user experience. My tech stack includes 
+      <strong>HTML, CSS, JavaScript, React, Node.js</strong> and more.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card">HTML</div>
+      <div class="skill-card">CSS</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">React</div>
+      <div class="skill-card">Node.js</div>
+      <div class="skill-card">MongoDB</div>
+      <div class="skill-card">Git/GitHub</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <h2>Featured Projects</h2>
+    <div class="box">
+      <div class="box-item" data-title="HTML Project" data-desc="Landing page built with pure HTML & CSS.">
+        <img src="./Html free icons designed by Freepik.jpeg" alt="HTML Project"/>
+        <h3>HTML Project</h3>
+      </div>
+      <div class="box-item" data-title="CSS Project" data-desc="Responsive portfolio website styled with CSS3.">
+        <img src="./Download CSS3 Logo Vector Online _ Logowik.jpeg" alt="CSS Project"/>
+        <h3>CSS Project</h3>
+      </div>
+      <div class="box-item" data-title="JavaScript Project" data-desc="Interactive web app with modern JS features.">
+        <img src="./2cf871a3-73ff-4e87-8e97-59c749eb0430.jpeg" alt="JavaScript Project"/>
+        <h3>JavaScript Project</h3>
+      </div>
+      <div class="box-item" data-title="Node.js Project" data-desc="Full-stack app built with Node.js & Express.">
+        <img src="./Let's Learn about _Node JS_ with iLearn for….jpeg" alt="Node.js Project"/>
+        <h3>Node.js Project</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT MODAL -->
+  <div id="projectModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Interested in working together? Let's connect!</p>
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input id="name" type="text" placeholder="Your name" required/>
+      
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="Your email" required/>
+      
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Write a message..." required></textarea>
+      
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© <span id="year"></span> Dilshodbek. All rights reserved.</p>
+    <div class="socials">
+      <a href="#"><i class="fa-brands fa-github"></i></a>
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-telegram"></i></a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
